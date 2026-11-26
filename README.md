@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Zyrus Ponce</h1>
 
 <p align="center">BS Information Technology Student | Aspiring Software Engineer</p>
-<p align="center">Web Development • Artificial Intelligence • Machine Learning</p>
+<p align="center">Web Development • Artificial Intelligence •Vibe Coding</p>
 
 ---
 
